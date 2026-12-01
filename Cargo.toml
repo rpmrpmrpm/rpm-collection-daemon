@@ -10,7 +10,7 @@ repository = "https://github.com/rpmrpmrpm/rpm-collection-daemon"
 rust-version = "1.89"
 
 [workspace.dependencies]
-base64 = "0.22"
+base64 = "0.23"
 serde = { version = "1", features = ["derive"] }
 serde_json = { version = "1", features = ["raw_value"] }
 serde_repr = "0.1"
