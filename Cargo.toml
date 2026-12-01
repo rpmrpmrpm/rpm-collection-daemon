@@ -41,7 +41,7 @@ lofty = "0.22"
 unicode-normalization = "0.1"
 futures-util = { version = "0.3", default-features = false, features = ["std"] }
 libc = "0.2"
-toml = { version = "0.8", default-features = false, features = ["parse"] }
+toml = { version = "1.2", default-features = false, features = ["parse"] }
 gethostname = "0.5"
 
 [profile.release]
