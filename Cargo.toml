@@ -37,7 +37,7 @@ tempfile = "3"
 rpm-wire = { path = "crates/rpm-wire" }
 rpm-peer = { path = "crates/rpm-peer" }
 rpm-collection = { path = "crates/rpm-collection" }
-lofty = "0.22"
+lofty = "0.25"
 unicode-normalization = "0.1"
 futures-util = { version = "0.3", default-features = false, features = ["std"] }
 libc = "0.2"
